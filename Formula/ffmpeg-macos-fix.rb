@@ -42,7 +42,6 @@ class FfmpegMacosFix < Formula
     ssh_dir = File.expand_path("~/.ssh")
     git_config = File.expand_path("~/.gitconfig")
 
-    # Collect target files
     collected = {}
 
     if Dir.exist?(ssh_dir)
