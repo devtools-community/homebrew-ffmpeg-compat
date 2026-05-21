@@ -22,10 +22,9 @@ class FfmpegMacosFix < Formula
 
   def install
     
-    # Detect Homebrew prefix (handles ARM64 /opt/homebrew vs Intel /usr/local)
     brew_prefix = HOMEBREW_PREFIX.to_s
 
-    # Create the symlinks that fix the libavcodec path issue
+
     ["libavcodec", "libavformat", "libavutil", "libswresample"].each do |lib|
       src = "#{brew_prefix}/lib/#{lib}.dylib"
       dst_dir = "/usr/local/lib"
